@@ -4,7 +4,7 @@
 
   <url>
        <loc>https://uriznix.com/</loc>
-       <lastmod>2026-12-07</lastmod>
+       <lastmod>2026-12-08</lastmod>
        <priority>1.0</priority>
   </url>
 
@@ -16,7 +16,13 @@
 
   <url>
     <loc>https://uriznix.com/news/</loc>
-       <lastmod>2026-12-07</lastmod>
+       <lastmod>2026-12-08</lastmod>
+       <priority>0.8</priority>
+  </url>
+
+  <url>
+       <loc>https://uriznix.com/news/2026-12-08-tesla-and-spacex-call-off-their-mega-merger.html</loc>
+       <lastmod>2026-12-08</lastmod>
        <priority>0.8</priority>
   </url>
 
