@@ -4,7 +4,7 @@
 
   <url>
        <loc>https://uriznix.com/</loc>
-       <lastmod>2026-12-11</lastmod>
+       <lastmod>2026-12-12</lastmod>
        <priority>1.0</priority>
   </url>
 
@@ -16,7 +16,13 @@
 
   <url>
     <loc>https://uriznix.com/news/</loc>
-       <lastmod>2026-12-11</lastmod>
+       <lastmod>2026-12-12</lastmod>
+       <priority>0.8</priority>
+  </url>
+
+  <url>
+       <loc>https://uriznix.com/news/2026-12-12-trump-and-putin-agree-on-holiday-truces-for-ukraine.html</loc>
+       <lastmod>2026-12-12</lastmod>
        <priority>0.8</priority>
   </url>
 
