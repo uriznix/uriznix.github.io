@@ -10,7 +10,7 @@ Software Engineer since the nineties, back when UNIX felt like a personality tra
 
 Most of my time now goes into connecting dots between AI, code and finance. Living on the investments has given me the time to do it well, without a sprint deadline, a standup, or someone asking if the ticket can still make it into this Friday’s release.
 
-[me@uriznix.com](mailto:me@uriznix.com)
+[linktr.ee/uriznix](https://linktr.ee/uriznix)
 
 <small>12/17/2026 edited by uriz.</small>
 
