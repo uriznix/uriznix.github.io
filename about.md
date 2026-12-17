@@ -12,6 +12,6 @@ Most of my time now goes into connecting dots between AI, code and finance. Livi
 
 [me@uriznix.com](mailto:me@uriznix.com)
 
-<small>12/17/2026 edited by <em>uriz</em>.</small>
+<small>12/17/2026 edited by uriz.</small>
 
 [home](./)
