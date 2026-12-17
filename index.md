@@ -1,5 +1,5 @@
 
-![avatar](.//assets/images/avatar.jpg)
+![avatar](./assets/images/avatar.jpg)
 
 **POSTS**
 
